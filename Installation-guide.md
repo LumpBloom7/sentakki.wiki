@@ -1,5 +1,3 @@
-# Installation guide
-
 The ruleset should work on every platform that osu!lazer supports, with few exceptions.
 
 Installing the ruleset is very straightforward and simple.

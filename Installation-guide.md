@@ -5,13 +5,14 @@ Installing the ruleset is very straightforward and simple.
 ## Step 1: Navigate to osu data directory
 
 From the osu settings menu, there should be a button to "open osu! folder". Alternatively on windows you could navigate to the data folder via this address `%appdata%/osu`.
-![Install guide image 1](/images/Instuction1.png)
+
+[[/images/Instuction1.png]]
 
 ## Step 2: Installing the ruleset
 
 Copy the ruleset file into the `rulesets` directory, do make sure that duplicate copies of the ruleset is overwritten.
 
-Other rulesets also could share the same folderr.
+Other rulesets also could share the same folder.
 
 ## Step 3: Have fun!
 

@@ -24,7 +24,9 @@ These notes will always appear at the center of the playfield. They do not have 
 
 [[images/Notes/Break.png]]
 
-These function identically to TAP notes, except they are worth 5 times as much. So hitting them will reward the player with an accuracy and score boost, along with adding contributing 5 to the combo. The accuracy penalty for getting a non Perfect/Great score is also multiplied by 5.
+These function identically to TAP notes, except they are worth 5 times as much and replaces TAPs with a `HitFinish` sample. Hitting them will reward the player with an accuracy and score boost, along with adding contributing 5 to the combo. The accuracy penalty for getting a non Perfect/Great score is also multiplied by 5.
+
+Break notes also plays a `Break` sample on top of the HitFinish sample, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin.
 
 ## SLIDEs
 

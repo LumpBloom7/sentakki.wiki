@@ -2,6 +2,9 @@ The ruleset should work on every platform that osu!lazer supports, with few exce
 
 Installing the ruleset is very straightforward and simple.
 
+## Supported platforms
+Windows, Mac OS, Linux
+
 ## Step 1: Navigate to osu data directory
 
 From the osu settings menu, there should be a button to "open osu! folder". Alternatively on windows you could navigate to the data folder via this address `%appdata%/osu`.

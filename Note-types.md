@@ -4,14 +4,14 @@
 
 These notes will appear from the centre and move outwards. Tap them as they intersect the ring to maximize score.
 
-```
-Score table:
-Miss    : 0 (0%)
-Meh     : 250 (50%)
-Good    : 400 (80%)
-Great   : 500 (100%)
-Perfect : 500 (100%)
-```
+| Judgement | Score Value | Accuracy |
+|-----------|-------------|----------|
+| Miss      | 0           | 0%       |
+| Meh       | 250         | 50%      |
+| Good      | 400         | 80%      |
+| Great     | 500         | 100%     |
+| Perfect   | 500         | 100%     |
+
 
 ## HOLDs
 
@@ -19,16 +19,16 @@ Perfect : 500 (100%)
 
 These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
 
-```
 Score table:
-Miss    : 0 (0%)
-Meh     : 250 (50%)
-Good    : 400 (80%)
-Great   : 500 (100%)
-Perfect : 500 (100%)
+| Judgement | Score Value | Accuracy |
+|-----------|-------------|----------|
+| Miss      | 0           | 0%       |
+| Meh       | 250         | 50%      |
+| Good      | 400         | 80%      |
+| Great     | 500         | 100%     |
+| Perfect   | 500         | 100%     |
 
 Judgements happen twice, once at the start and once at the end. Which means the maximum score obtainable is 1000 for a single hold note.
-```
 
 ```none
 Protip: On extremely long HOLD notes, players may release the note while attending to other notes as long as they RELEASE the note when the tail arrives.
@@ -40,14 +40,13 @@ Protip: On extremely long HOLD notes, players may release the note while attendi
 
 These notes will always appear at the center of the playfield. They do not have a strict timing window. The judgement is determined based on how long the player held it down.
 
-```
-Score table:
-Miss    : 0 (0%)
-Meh     : 250 (50%)
-Good    : 400 (80%)
-Great   : 500 (100%)
-Perfect : 500 (100%)
-```
+| Judgement | Score Value | Accuracy |
+|-----------|-------------|----------|
+| Miss      | 0           | 0%       |
+| Meh       | 250         | 50%      |
+| Good      | 400         | 80%      |
+| Great     | 500         | 100%     |
+| Perfect   | 500         | 100%     |
 
 ## BREAKs
 
@@ -59,14 +58,13 @@ The base score of this note type is much higher than the typical note, and in tu
 
 TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
 
-```
-Score table:
-Miss    : 0 (0%)
-Meh     : 1000 (38%)
-Good    : 2000 (77%)
-Great   : 2500 (96%)
-Perfect : 2600 (100%)
-```
+| Judgement | Score Value | Accuracy |
+|-----------|-------------|----------|
+| Miss      | 0           | 0%       |
+| Meh       | 1000        | 38%      |
+| Good      | 2000        | 77%      |
+| Great     | 2500        | 96%      |
+| Perfect   | 2600        | 100%     |
 
 Break notes also plays a `Break` sample on top of the HitFinish sample on a `Perfect` judgement, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin. 
 

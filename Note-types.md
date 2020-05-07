@@ -4,11 +4,31 @@
 
 These notes will appear from the centre and move outwards. Tap them as they intersect the ring to maximize score.
 
+```
+Score table:
+Miss    : 0 (0%)
+Meh     : 250 (50%)
+Good    : 400 (80%)
+Great   : 500 (100%)
+Perfect : 500 (100%)
+```
+
 ## HOLDs
 
 [[images/Notes/Hold.png]]
 
 These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
+
+```
+Score table:
+Miss    : 0 (0%)
+Meh     : 250 (50%)
+Good    : 400 (80%)
+Great   : 500 (100%)
+Perfect : 500 (100%)
+
+Judgements happen twice, once at the start and once at the end. Which means the maximum score obtainable is 1000 for a single hold note.
+```
 
 ```none
 Protip: On extremely long HOLD notes, players may release the note while attending to other notes as long as they RELEASE the note when the tail arrives.
@@ -20,13 +40,37 @@ Protip: On extremely long HOLD notes, players may release the note while attendi
 
 These notes will always appear at the center of the playfield. They do not have a strict timing window. The judgement is determined based on how long the player held it down.
 
+```
+Score table:
+Miss    : 0 (0%)
+Meh     : 250 (50%)
+Good    : 400 (80%)
+Great   : 500 (100%)
+Perfect : 500 (100%)
+```
+
 ## BREAKs
 
 [[images/Notes/Break.png]]
 
-These function identically to TAP notes, except they are worth 5 times as much and replaces TAPs with a `HitFinish` sample. Hitting them will reward the player with an accuracy and score boost, along with adding contributing 5 to the combo. The accuracy penalty for getting a non Perfect/Great score is also multiplied by 5.
+These function identically to TAP notes, except they have a different judgement scheme. 
 
-Break notes also plays a `Break` sample on top of the HitFinish sample, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin.
+The base score of this note type is much higher than the typical note, and in turn has a higher accuracy weight. These notes also differentiate between `Great`s and `Perfect`s, so you'll lose a bit of acc even on a `Great` judgement.
+
+TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
+
+```
+Score table:
+Miss    : 0 (0%)
+Meh     : 1000 (38%)
+Good    : 2000 (77%)
+Great   : 2500 (96%)
+Perfect : 2600 (100%)
+```
+
+Break notes also plays a `Break` sample on top of the HitFinish sample on a `Perfect` judgement, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin. 
+
+> On the 2020.419.0 version of sentakki, the break sample played regardless of the result as long as the note is hit. The scoring is 5x taps, and treated `Great`s and `Perfect`s identically. It also increases combo by 5 instead of 1.
 
 ## SLIDEs
 

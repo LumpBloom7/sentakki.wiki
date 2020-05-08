@@ -66,7 +66,7 @@ TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on 
 | Great     | 2500        | 96%      |
 | Perfect   | 2600        | 100%     |
 
-Break notes also plays a `Break` sample on top of the HitFinish sample on a `Perfect` judgement, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin. 
+Break notes also plays a `Break` sample on top of the HitFinish sample on a `Perfect` judgement, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin. The sample can be toggled in the settings menu.
 
 > NOTE: On the 2020.419.0 version of sentakki, the break sample played regardless of the result as long as the note is hit. The scoring is 5x taps, and treated `Great`s and `Perfect`s identically. It also increases combo by 5 instead of 1.
 

@@ -19,7 +19,6 @@ These notes will appear from the centre and move outwards. Tap them as they inte
 
 These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
 
-Score table:
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
@@ -81,10 +80,10 @@ These notes also do not block input, so they can be hit with other notes at the 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Meh       | 1000        | 38%      |
-| Good      | 2000        | 77%      |
-| Great     | 2500        | 96%      |
-| Perfect   | 2600        | 100%     |
+| Meh       | 250         | 50%      |
+| Good      | 400         | 80%      |
+| Great     | 500         | 100%     |
+| Perfect   | 500         | 100%     |
 
 ## SLIDEs
 

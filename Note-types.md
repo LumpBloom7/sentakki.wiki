@@ -1,11 +1,11 @@
 ## TAPs
 
-[[images/Notes/Tap.png]]
+[[images/Notes/TAP.png]]
 
 These notes will appear from the centre and move outwards. Tap them as they intersect the ring to maximize score.
 
 | Judgement | Score Value | Accuracy |
-|-----------|-------------|----------|
+| --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
 | Meh       | 250         | 50%      |
 | Good      | 400         | 80%      |
@@ -15,13 +15,13 @@ These notes will appear from the centre and move outwards. Tap them as they inte
 
 ## HOLDs
 
-[[images/Notes/Hold.png]]
+[[images/Notes/HOLD.png]]
 
 These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
 
 Score table:
 | Judgement | Score Value | Accuracy |
-|-----------|-------------|----------|
+| --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
 | Meh       | 250         | 50%      |
 | Good      | 400         | 80%      |
@@ -36,12 +36,12 @@ Protip: On extremely long HOLD notes, players may release the note while attendi
 
 ## TOUCH HOLDs
 
-[[images/Notes/TouchHold.png]]
+[[images/Notes/TOUCHHOLD.png]]
 
 These notes will always appear at the center of the playfield. They do not have a strict timing window. The judgement is determined based on how long the player held it down.
 
 | Judgement | Score Value | Accuracy |
-|-----------|-------------|----------|
+| --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
 | Meh       | 250         | 50%      |
 | Good      | 400         | 80%      |
@@ -50,16 +50,16 @@ These notes will always appear at the center of the playfield. They do not have 
 
 ## BREAKs
 
-[[images/Notes/Break.png]]
+[[images/Notes/BREAK.png]]
 
-These function identically to TAP notes, except they have a different judgement scheme. 
+These function identically to TAP notes, except they have a different judgement scheme.
 
 The base score of this note type is much higher than the typical note, and in turn has a higher accuracy weight. These notes also differentiate between `Great`s and `Perfect`s, so you'll lose a bit of acc even on a `Great` judgement.
 
 TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
 
 | Judgement | Score Value | Accuracy |
-|-----------|-------------|----------|
+| --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
 | Meh       | 1000        | 38%      |
 | Good      | 2000        | 77%      |
@@ -69,6 +69,22 @@ TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on 
 Break notes also plays a `Break` sample on top of the HitFinish sample on a `Perfect` judgement, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin. The sample can be toggled in the settings menu.
 
 > NOTE: On the 2020.419.0 version of sentakki, the break sample played regardless of the result as long as the note is hit. The scoring is 5x taps, and treated `Great`s and `Perfect`s identically. It also increases combo by 5 instead of 1.
+
+## TOUCH (🧪Experimental)
+
+[[images/Notes/TOUCH.png]]
+
+These are similar to TAP notes, except they can appear anywhere on the playfield. They are pretty easy to hit, as early hits are still considered perfect.
+
+These notes also do not block input, so they can be hit with other notes at the same time.
+
+| Judgement | Score Value | Accuracy |
+| --------- | ----------- | -------- |
+| Miss      | 0           | 0%       |
+| Meh       | 1000        | 38%      |
+| Good      | 2000        | 77%      |
+| Great     | 2500        | 96%      |
+| Perfect   | 2600        | 100%     |
 
 ## SLIDEs
 

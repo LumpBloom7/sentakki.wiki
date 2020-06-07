@@ -53,7 +53,7 @@ There are three options provided within the dropdown.
 
 ## Note entry speed
 
-This adjusts the animation speed of [TAP notes](https://github.com/LumpBloom7/sentakki/wiki/Note-types#taps) and [HOLD notes](https://github.com/LumpBloom7/sentakki/wiki/Note-types#holds). The animation time is split between the initial fade-in/scale-in and the movement towards the ring.
+This adjusts the animation speed of [TAP notes](https://github.com/LumpBloom7/sentakki/wiki/Note-types#taps), [HOLD notes](https://github.com/LumpBloom7/sentakki/wiki/Note-types#holds) and [BREAK notes](https://github.com/LumpBloom7/sentakki/wiki/Note-types#breaks). The animation time is split between the initial fade-in/scale-in and the movement towards the ring.
 
 The small number is meant to be a rough approximation to the speed values of maimai.
 

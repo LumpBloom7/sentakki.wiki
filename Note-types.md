@@ -4,6 +4,8 @@
 
 These notes will appear from the centre and move outwards. Tap them as they intersect the ring to maximize score.
 
+Appears yellow when another notes shares the same StartTime.
+
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
@@ -18,6 +20,8 @@ These notes will appear from the centre and move outwards. Tap them as they inte
 [[images/Notes/HOLD.png]]
 
 These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
+
+Appears yellow when another notes shares the same StartTime.
 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
@@ -47,27 +51,30 @@ These notes will always appear at the center of the playfield. They do not have 
 | Great     | 500         | 100%     |
 | Perfect   | 500         | 100%     |
 
-## BREAKs
+## BREAK modifier
 
 [[images/Notes/BREAK.png]]
 
-These function identically to TAP notes, except they have a different judgement scheme.
+These modifier enhances the scoring of existing notes.
 
-The base score of this note type is much higher than the typical note, and in turn has a higher accuracy weight. These notes also differentiate between `Great`s and `Perfect`s, so you'll lose a bit of acc even on a `Great` judgement.
+Notes with the Break modifier will appear OrangeRed. And takes priority over other potential colours (twin colour or original colour)
+
+The base score of this notes with this modifier is much higher than the typical note, and in turn has a higher accuracy weight. These notes also differentiate between `Great`s and `Perfect`s, so you'll lose a bit of acc even on a `Great` judgement.
 
 TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
 
-| Judgement | Score Value | Accuracy |
-| --------- | ----------- | -------- |
-| Miss      | 0           | 0%       |
-| Meh       | 1000        | 38%      |
-| Good      | 2000        | 77%      |
-| Great     | 2500        | 96%      |
-| Perfect   | 2600        | 100%     |
+| Judgement | Score Value (twice for holds) | Accuracy (twice for holds) |
+| --------- | ----------------------------- | -------------------------- |
+| Miss      | 0                             | 0%                         |
+| Meh       | 1000                          | 38%                        |
+| Good      | 2000                          | 77%                        |
+| Great     | 2500                          | 96%                        |
+| Perfect   | 2600                          | 100%                       |
 
 Break notes also plays a `Break` sample on top of the HitFinish sample on a `Perfect` judgement, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin. The sample can be toggled in the settings menu.
 
 > NOTE: On the 2020.419.0 version of sentakki, the break sample played regardless of the result as long as the note is hit. The scoring is 5x taps, and treated `Great`s and `Perfect`s identically. It also increases combo by 5 instead of 1.
+
 
 ## TOUCH (🧪Experimental)
 

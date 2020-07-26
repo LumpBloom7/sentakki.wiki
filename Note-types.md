@@ -92,6 +92,28 @@ These notes also do not block input, so they can be hit with other notes at the 
 | Great     | 500         | 100%     |
 | Perfect   | 500         | 100%     |
 
-## SLIDEs
+## SLIDEs (🧪Experimental)
 
-Slides will be coming soon in a future release.
+**ONLY AVAILABLE WITH THE PATTERN GENERATOR**
+
+[[images/Notes/SLIDE.png]]
+
+SLIDEs are composed of two separate hit objects. A TAP reskinned to use a star, and a slide body, composed of numerous chevrons.
+
+The TAP behaves exactly like the regular counterpart, even having the ability to possess the BREAK modifier.
+
+The SLIDE part is a hit object that varies in distance and shape. Players must roughly trace through the entire path to complete it. Another star will follow the path to indicate the duration of the slide. A player must roughly trace through the entire body before they can finish the slide, which has a hitwindow. Finishing the slide wayy too early will not result in a miss, only a meh judgement.
+
+| Judgement | Score Value | Accuracy |
+| --------- | ----------- | -------- |
+| Miss      | 0           | 0%       |
+| Meh       | 250         | 50%      |
+| Good      | 400         | 80%      |
+| Great     | 500         | 100%     |
+| Perfect   | 500         | 100%     |
+
+Slide notes also plays a `Slide` sample when beginning the slide, and is skinnable by adding a `slide.(wav/mp3/ogg)` sound file in your skin. The sample can be toggled in the settings menu.
+
+```none
+Protip: A player can finish most of the body ahead of time, and attend to other notes before returning to finish the last bit of the slide.
+```

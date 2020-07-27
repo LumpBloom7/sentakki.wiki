@@ -4,7 +4,7 @@
 
 These notes will appear from the centre and move outwards. Tap them as they intersect the ring to maximize score.
 
-Appears yellow when another notes shares the same StartTime.
+Appears yellow when another note shares the same StartTime.
 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
@@ -19,9 +19,11 @@ Appears yellow when another notes shares the same StartTime.
 
 [[images/Notes/HOLD.png]]
 
+HOLDs are composed of two separate hit objects. A TAP, and a RELEASE.
+
 These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
 
-Appears yellow when another notes shares the same StartTime.
+Appears yellow when another note shares the same StartTime.
 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |

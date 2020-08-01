@@ -65,7 +65,7 @@ The base score of this notes with this modifier is much higher than the typical 
 
 TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
 
-| Judgement | Score Value (twice for holds) | Accuracy (twice for holds) |
+| Judgement | Score Value | Accuracy|
 | --------- | ----------------------------- | -------------------------- |
 | Miss      | 0                             | 0%                         |
 | Meh       | 1000                          | 38%                        |

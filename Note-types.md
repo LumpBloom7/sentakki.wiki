@@ -77,24 +77,7 @@ Break notes also plays a `Break` sample on top of the HitFinish sample on a `Per
 
 > NOTE: On the 2020.419.0 version of sentakki, the break sample played regardless of the result as long as the note is hit. The scoring is 5x taps, and treated `Great`s and `Perfect`s identically. It also increases combo by 5 instead of 1.
 
-
-## TOUCH (🧪Experimental)
-
-[[images/Notes/TOUCH.png]]
-
-These are similar to TAP notes, except they can appear anywhere on the playfield. They are pretty easy to hit, as early hits are still considered perfect.
-
-These notes also do not block input, so they can be hit with other notes at the same time.
-
-| Judgement | Score Value | Accuracy |
-| --------- | ----------- | -------- |
-| Miss      | 0           | 0%       |
-| Meh       | 250         | 50%      |
-| Good      | 400         | 80%      |
-| Great     | 500         | 100%     |
-| Perfect   | 500         | 100%     |
-
-## SLIDEs (🧪Experimental)
+## SLIDEs
 
 **ONLY AVAILABLE WITH THE PATTERN GENERATOR**
 
@@ -119,3 +102,20 @@ Slide notes also plays a `Slide` sample when beginning the slide, and is skinnab
 ```none
 Protip: A player can finish most of the body ahead of time, and attend to other notes before returning to finish the last bit of the slide.
 ```
+
+## TOUCH (🧪Experimental)
+
+[[images/Notes/TOUCH.png]]
+
+These are similar to TAP notes, except they can appear anywhere on the playfield. They are pretty easy to hit, as early hits are still considered perfect.
+
+These notes also do not block input, so they can be hit with other notes at the same time.
+
+| Judgement | Score Value | Accuracy |
+| --------- | ----------- | -------- |
+| Miss      | 0           | 0%       |
+| Meh       | 250         | 50%      |
+| Good      | 400         | 80%      |
+| Great     | 500         | 100%     |
+| Perfect   | 500         | 100%     |
+

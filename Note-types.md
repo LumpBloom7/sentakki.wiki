@@ -87,7 +87,7 @@ SLIDEs are composed of two separate hit objects. A TAP reskinned to use a star, 
 
 The TAP behaves exactly like the regular counterpart, even having the ability to possess the BREAK modifier.
 
-The SLIDE part is a hit object that varies in distance and shape. Players must roughly trace through the entire path to complete it. Another star will follow the path to indicate the duration of the slide. A player must roughly trace through the entire body before they can finish the slide, which has a hitwindow. Finishing the slide wayy too early will not result in a miss, only a meh judgement.
+The SLIDE part is a hit object that varies in distance and shape. Players must roughly trace through the entire path to complete it. Another star will follow the path to indicate the duration of the slide after a short delay. A player must roughly trace through the entire body before they can finish the slide, which has a hitwindow. Finishing the slide wayy too early will not result in a miss, only a meh judgement. Tracing can be done as early as after the TAP note, and does not need to be in sync with the animation. 
 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |

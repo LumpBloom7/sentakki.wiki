@@ -79,8 +79,6 @@ Break notes also plays a `Break` sample on top of the HitFinish sample on a `Per
 
 ## SLIDEs
 
-**ONLY AVAILABLE WITH THE PATTERN GENERATOR**
-
 [[images/Notes/SLIDE.png]]
 
 SLIDEs are composed of two separate hit objects. A TAP reskinned to use a star, and a slide body, composed of numerous chevrons.

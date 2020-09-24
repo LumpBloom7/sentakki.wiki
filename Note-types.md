@@ -19,9 +19,11 @@ Appears yellow when another note shares the same StartTime.
 
 [[images/Notes/HOLD.png]]
 
-HOLDs are composed of two separate hit objects. A TAP, and a RELEASE.
+HOLDs require players to hold the notes for the entire duration of the note. HOLDs are percentage based, so maximizing your hold duration is a player's best bet to get the highest result. 
 
 These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
+
+When beginning the hold, your timing will determine the maximum result obtainable from that particular hold. For example, if you start holding far too early and get a `Good`, you'll at best get a `Good` for the entire note, even if you hold the note for the entire duration.
 
 Appears yellow when another note shares the same StartTime.
 
@@ -33,7 +35,6 @@ Appears yellow when another note shares the same StartTime.
 | Great     | 500         | 100%     |
 | Perfect   | 500         | 100%     |
 
-Judgements happen twice, once at the start and once at the end. Which means the maximum score obtainable is 1000 for a single hold note.
 
 ```none
 Protip: On extremely long HOLD notes, players may release the note while attending to other notes as long as they RELEASE the note when the tail arrives.
@@ -65,7 +66,7 @@ The base score of this notes with this modifier is much higher than the typical 
 
 TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
 
-| Judgement | Score Value | Accuracy|
+| Judgement | Score Value                   | Accuracy                   |
 | --------- | ----------------------------- | -------------------------- |
 | Miss      | 0                             | 0%                         |
 | Meh       | 1000                          | 38%                        |

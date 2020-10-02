@@ -9,31 +9,29 @@ Appears yellow when another note shares the same StartTime.
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Meh       | 250         | 50%      |
-| Good      | 400         | 80%      |
-| Great     | 500         | 100%     |
-| Perfect   | 500         | 100%     |
+| Meh       | 50          | 16.66%   |
+| Good      | 200         | 66.66%   |
+| Great     | 300         | 100%     |
 
 
 ## HOLDs
 
 [[images/Notes/HOLD.png]]
 
-HOLDs require players to hold the notes for the entire duration of the note. HOLDs are percentage based, so maximizing your hold duration is a player's best bet to get the highest result. 
+HOLDs are composed of two separate hit objects. A TAP, and a RELEASE.
+
+HOLDs require players to hold the notes for the entire duration of the note. HOLDs are percentage based, so maximizing hold duration is a player's best bet to get the highest result. 
 
 These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
-
-When beginning the hold, your timing will determine the maximum result obtainable from that particular hold. For example, if you start holding far too early and get a `Good`, you'll at best get a `Good` for the entire note, even if you hold the note for the entire duration.
 
 Appears yellow when another note shares the same StartTime.
 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Meh       | 250         | 50%      |
-| Good      | 400         | 80%      |
-| Great     | 500         | 100%     |
-| Perfect   | 500         | 100%     |
+| Meh       | 50  * 2     | 16.66%   |
+| Good      | 200 * 2     | 66.66%   |
+| Great     | 300 * 2     | 100%     |
 
 
 ```none
@@ -49,10 +47,9 @@ These notes will always appear at the center of the playfield. They do not have 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Meh       | 250         | 50%      |
-| Good      | 400         | 80%      |
-| Great     | 500         | 100%     |
-| Perfect   | 500         | 100%     |
+| Meh       | 50          | 16.66%   |
+| Good      | 200         | 66.66%   |
+| Great     | 300         | 100%     |
 
 ## BREAK modifier
 
@@ -66,13 +63,12 @@ The base score of this notes with this modifier is much higher than the typical 
 
 TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
 
-| Judgement | Score Value                   | Accuracy                   |
-| --------- | ----------------------------- | -------------------------- |
-| Miss      | 0                             | 0%                         |
-| Meh       | 1000                          | 38%                        |
-| Good      | 2000                          | 77%                        |
-| Great     | 2500                          | 96%                        |
-| Perfect   | 2600                          | 100%                       |
+| Judgement | Score Value | Accuracy |
+| --------- | ----------- | -------- |
+| Miss      | 0           | 0%       |
+| Meh       | 250         | 16.66%   |
+| Good      | 1000        | 66.66%   |
+| Great     | 1500        | 100%     |
 
 Break notes also plays a `Break` sample on top of the HitFinish sample on a `Perfect` judgement, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin. The sample can be toggled in the settings menu.
 
@@ -91,10 +87,9 @@ The SLIDE part is a hit object that varies in distance and shape. Players must r
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Meh       | 250         | 50%      |
-| Good      | 400         | 80%      |
-| Great     | 500         | 100%     |
-| Perfect   | 500         | 100%     |
+| Meh       | 50          | 16.66%   |
+| Good      | 200         | 66.66%   |
+| Great     | 300         | 100%     |
 
 Slide notes also plays a `Slide` sample when beginning the slide, and is skinnable by adding a `slide.(wav/mp3/ogg)` sound file in your skin. The sample can be toggled in the settings menu.
 
@@ -113,8 +108,7 @@ These notes also do not block input, so they can be hit with other notes at the 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Meh       | 250         | 50%      |
-| Good      | 400         | 80%      |
-| Great     | 500         | 100%     |
-| Perfect   | 500         | 100%     |
+| Meh       | 50          | 16.66%   |
+| Good      | 200         | 66.66%   |
+| Great     | 300         | 100%     |
 

@@ -25,7 +25,8 @@ DISCLAIMER: This information is only used to sideload the app using your account
 9. Go to Settings > Device Management > Your Email. Tap on *Trust (Your Email)* and tap on *Trust*.
 ![Device Management](https://i.imgur.com/bP8i6LQ.png)
 ![Developer Page](https://i.imgur.com/piTCWKz.png)
-10. You should now be able to open the AltStore app. Before that, download the osu! iPA. My latest iPAs of osu! should be hosted [here](https://link.ezz.moe/osulazer).
+10. You should now be able to open the AltStore app. Before that, download the osu! iPA. My latest iPAs of osu! should be hosted Sentakki Discord server.  
+The builds are located in #ios-builds, if they're not there, request the iOS role in #general.
 11. Open the AltStore app, and go to *My Apps*.
 ![My Apps Section](https://i.imgur.com/RzwfCoc.png)
 12. Click on the *+* button and locate the osu! iPA we just downloaded earlier.

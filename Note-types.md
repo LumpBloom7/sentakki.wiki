@@ -95,7 +95,7 @@ Slide notes also plays a `Slide` sample when beginning the slide, and is skinnab
 Protip: A player can finish most of the body ahead of time, and attend to other notes before returning to finish the last bit of the slide.
 ```
 
-## TOUCH (🧪Experimental)
+## TOUCH
 
 [[images/Notes/TOUCH.png]]
 

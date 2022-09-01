@@ -17,7 +17,17 @@ Copy the ruleset file into the `rulesets` directory, do make sure that duplicate
 
 Other rulesets also could share the same folder.
 
-## Step 3: Have fun!
+## [OPTIONAL] Step 3: Installing different ruleset languages (for supported rulesets)
+
+Download the language zips of your choice. The folder(s) for languages are named by their two-letter locale code within the zips. These folders can be placed alongside the ruleset in the ruleset folder.
+
+![image](https://user-images.githubusercontent.com/12001167/188015130-4d2ac1ce-a537-4bef-98a8-474b0fd1a4a1.png)
+
+**Locales for different rulesets can be extracted in the same destination without conflicts, since they use their own localization files within the locale folders.**
+
+**Updates to translations can also be extracted in the same position without conflicts (they will replace older versions).**
+
+## Step 4: Have fun!
 
 After completing the above steps, you may need to restart lazer if it is already open. Once lazer is started, you should see the ruleset alongside the standard rulesets.
 

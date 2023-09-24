@@ -16,7 +16,7 @@ In Android, there isn't the "Open osu! folder" button. You can access the `Andro
 
 ## Step 2: Installing the ruleset
 
-Copy the ruleset file into the `rulesets` directory, to make sure that duplicate copies of the ruleset are overwritten.
+Copy the ruleset file into the `rulesets` directory. Make sure that duplicate copies of the ruleset are overwritten.
 
 All rulesets should be in this folder.
 

@@ -1,38 +1,39 @@
-The ruleset should work on every platform that osu!lazer supports, with few exceptions.
+The ruleset should work on every platform that osu!(lazer) supports, with few exceptions.
 
-Installing the ruleset is very straightforward and simple.
+Installing rulesets is very straightforward and simple.
 
-## Supported platforms
-Windows, Mac OS, Linux
+## Step 1: Navigate to `osu` data directory
 
-## Step 1: Navigate to osu data directory
+### Windows, macOS, and Linux
 
-From the osu settings menu, there should be a button to "open osu! folder". Alternatively on windows you could navigate to the data folder directly via Windows Explorer, by default this location is `%AppData%/osu!/rulesets`
+From the osu! settings menu, there should be a button named "Open osu! folder". Alternatively, on Windows you could navigate to the data folder directly via Windows Explorer, by default this location is `%AppData%/osu!/rulesets`.
 
 [[/images/Instuction1.png]]
 
+### Android
+
+In Android, there isn't the "Open osu! folder" button. You can access the `Android/data/sh.ppy.osulazer/files/rulesets` folder using [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver).
+
 ## Step 2: Installing the ruleset
 
-Copy the ruleset file into the `rulesets` directory, do make sure that duplicate copies of the ruleset is overwritten.
+Copy the ruleset file into the `rulesets` directory, to make sure that duplicate copies of the ruleset are overwritten.
 
-Other rulesets also could share the same folder.
+All rulesets should be in this folder.
 
 ## [OPTIONAL] Step 3: Installing different ruleset languages (for supported rulesets)
 
-Download the language zips of your choice. The folder(s) for languages are named by their two-letter locale code within the zips. These folders can be placed alongside the ruleset in the ruleset folder.
+Download the language zips of your choice. The folder(s) for languages are named by their two-letter locale code within the zips. These folders can be placed alongside the ruleset in the `rulesets` folder.
 
-![image](https://user-images.githubusercontent.com/12001167/188015130-4d2ac1ce-a537-4bef-98a8-474b0fd1a4a1.png)
+![](https://user-images.githubusercontent.com/12001167/188015130-4d2ac1ce-a537-4bef-98a8-474b0fd1a4a1.png "Folder with rulesets and localisation files")
 
-**Locales for different rulesets can be extracted in the same destination without conflicts, since they use their own localization files within the locale folders.**
-
-**Updates to translations can also be extracted in the same position without conflicts (they will replace older versions).**
+Locales for different rulesets can be extracted and updated in the same destination without conflicts, since they use their own localisation files within the locale folders.
 
 ## Step 4: Have fun!
 
 After completing the above steps, you may need to restart lazer if it is already open. Once lazer is started, you should see the ruleset alongside the standard rulesets.
 
-## **Notes**
+## Notes
 
 Rulesets do **NOT** update automatically alongside lazer.
 
-Most of the time rulesets should continue to function with newer versions of lazer, but there will be times where a change in lazer may render the ruleset unplayable. On such cases, ruleset developers will typically release a new version of the ruleset to resolve such issues.
+Most of the time, rulesets should continue to function with newer versions of lazer, but there will be times when a change in lazer may render the ruleset unplayable. In such cases, ruleset developers often release a new version of the ruleset to resolve such issues.

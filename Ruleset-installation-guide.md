@@ -12,7 +12,13 @@ From the osu! settings menu, there should be a button named "Open osu! folder". 
 
 ### Android
 
+*Note: sentakki does support the DLL method, you can get an APK with sentakki in the `#android-builds` channel in the [hishikki Dev Server](https://discord.com/invite/CQPNADu).*
+
 In Android, there isn't the "Open osu! folder" button. You can access the `Android/data/sh.ppy.osulazer/files/rulesets` folder using [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver).
+
+### iOS
+
+See [[iOS installation guide]].
 
 ## Step 2: Installing the ruleset
 
@@ -20,7 +26,7 @@ Copy the ruleset file into the `rulesets` directory. Make sure that duplicate co
 
 All rulesets should be in this folder.
 
-## [OPTIONAL] Step 3: Installing different ruleset languages (for supported rulesets)
+## [OPTIONAL] Step 3: Installing different ruleset languages
 
 Download the language zips of your choice. The folder(s) for languages are named by their two-letter locale code within the zips. These folders can be placed alongside the ruleset in the `rulesets` folder.
 

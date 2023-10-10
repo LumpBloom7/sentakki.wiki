@@ -59,7 +59,7 @@ These modifier enhances the scoring of existing notes.
 
 Notes with the Break modifier will appear OrangeRed. And takes priority over other potential colours (twin colour or original colour)
 
-The base score of this notes with this modifier is much higher than the typical note, and in turn has a higher accuracy weight. These notes also differentiate between `Great`s and `Perfect`s, so you'll lose a bit of acc even on a `Great` judgement.
+A bonus is given when hitting the note with CRITICAL timing. This bonus doesn't effect accuracy.
 
 TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
 

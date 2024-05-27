@@ -14,7 +14,7 @@ From the osu! settings menu, there should be a button named "Open osu! folder". 
 
 *Note: sentakki doesn't support the DLL installation method, you can instead get a prebuilt APK with sentakki in the `#android-builds` channel in the [hishikki Dev Server](https://discord.com/invite/CQPNADu).*
 
-In Android, there isn't the "Open osu! folder" button. You can access the `Android/data/sh.ppy.osulazer/files/rulesets` folder using [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver).
+In Android, there isn't the "Open osu! folder" button. You can access the `Android/data/sh.ppy.osulazer/files/rulesets` folder using a computer.
 
 ### iOS
 

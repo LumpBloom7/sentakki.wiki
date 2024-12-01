@@ -1,4 +1,4 @@
-[[images/logov3.png]]
+[[images/logov4.png]]
 
 Welcome to the sentakki wiki!
 

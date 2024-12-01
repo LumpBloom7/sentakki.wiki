@@ -1,6 +1,6 @@
 ## TAPs
 
-[[images/Notes/TAP.png]]
+[[images/Notes/tap.png]]
 
 These notes will appear from the centre and move outwards. Tap them as they intersect the ring to maximize score.
 
@@ -9,34 +9,28 @@ Appears yellow when another note shares the same StartTime.
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Good      | 100         | 33.33%   |
-| Great     | 200         | 66.66%   |
-| Perfect   | 300         | 100%     |
-
+| Good      | 100         | 32.78%   |
+| Great     | 200         | 65.57%   |
+| Perfect   | 300         | 98.36%   |
+| Critical  | 305         | 100%     |
 
 ## HOLDs
 
-[[images/Notes/HOLD.png]]
+[[images/Notes/hold.png]]
 
-HOLDs are composed of two separate hit objects. A TAP, and a RELEASE.
+HOLDs are composed of two timed judgements. The tap and the release are independently judged.
 
-HOLDs require players to hold the notes for the entire duration of the note. HOLDs are percentage based, so maximizing hold duration is a player's best bet to get the highest result.
-
-These notes will appear from the centre and move outwards. Tap them as the head intersects the ring, then release the note when the tail reaches the ring.
-
-Appears yellow when another note shares the same StartTime.
+HOLDs require players to hold the notes for the entire duration of the note. If the player releases it prematurely, they may "re-catch" the note without penalty if done within a short timespan, after which the judgement slowly goes down, capping at a "Good" judgement if the player does eventually re-catch the note.
 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Good      | 100  * 2    | 33.33%   |
-| Great     | 200 * 2     | 66.66%   |
-| Perfect   | 300 * 2     | 100%     |
+| Good      | 100         | 32.78%   |
+| Great     | 200         | 65.57%   |
+| Perfect   | 300         | 98.36%   |
+| Critical  | 305         | 100%     |
 
-
-```none
-Protip: On extremely long HOLD notes, players may release the note while attending to other notes as long as they RELEASE the note when the tail arrives.
-```
+<sub> Th
 
 ## TOUCH HOLDs
 
@@ -47,47 +41,49 @@ These notes will always appear at the center of the playfield. They do not have 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Good      | 100         | 33.33%   |
-| Great     | 200         | 66.66%   |
-| Perfect   | 300         | 100%     |
+| Good      | 100         | 32.78%   |
+| Great     | 200         | 65.57%   |
+| Perfect   | 300         | 98.36%   |
+| Critical  | 305         | 100%     |
 
 ## BREAK modifier
 
-[[images/Notes/BREAK.png]]
+[[images/Notes/break.png]]
 
-These modifier enhances the scoring of existing notes.
+These modifier enhances the scoring of existing notes by multiplying their weighting by 5.
 
 Notes with the Break modifier will appear OrangeRed. And takes priority over other potential colours (twin colour or original colour)
-
-A bonus is given when hitting the note with CRITICAL timing. This bonus doesn't effect accuracy.
 
 TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Good      | 500         | 33.33%   |
-| Great     | 1000        | 66.66%   |
-| Perfect   | 1500        | 100%     |
+| Good      | 100 * 5     | 32.78%   |
+| Great     | 200 * 5     | 65.57%   |
+| Perfect   | 300 * 5     | 98.36%   |
+| Critical  | 305 * 5     | 100%     |
 
-Break notes also plays a `Break` sample on top of the HitFinish sample on a `Perfect` judgement, and is skinnable by adding a `Break(wav/mp3/ogg)` sound file in your skin. The sample can be toggled in the settings menu.
 
 ## SLIDEs
 
-[[images/Notes/SLIDE.png]]
+[[images/Notes/slide.png]]
 
 SLIDEs are composed of two separate hit objects. A TAP reskinned to use a star, and a slide body, composed of numerous chevrons.
 
 The TAP behaves exactly like the regular counterpart, even having the ability to possess the BREAK modifier.
 
-The SLIDE part is a hit object that varies in distance and shape. Players must roughly trace through the entire path to complete it. Another star will follow the path to indicate the duration of the slide after a short delay. A player must roughly trace through the entire body before they can finish the slide, which has a hitwindow. Finishing the slide wayy too early will not result in a miss, only a meh judgement. Tracing can be done as early as after the TAP note, and does not need to be in sync with the animation.
+The SLIDE part is a hit object that varies in distance and shape. Players must roughly trace through the entire path to complete it. Another star will follow the path to indicate the duration of the slide after a short delay. A player must roughly trace through the entire body before they can finish the slide, which has a hitwindow. There is no early miss window for the slide body.  Tracing can be done as early as after the TAP note, and does not need to be in sync with the animation.
+
+SLIDEs bodies are worth 3 times the value of a TAP, and can also have the BREAK modifier with changes it to be worth 5 times the value of a TAP.
 
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Good      | 100         | 33.33%   |
-| Great     | 200         | 66.66%   |
-| Perfect   | 300         | 100%     |
+| Good      | 100 * 3     | 32.78%   |
+| Great     | 200 * 3     | 65.57%   |
+| Perfect   | 300 * 3     | 98.36%   |
+| Critical  | 305 * 3     | 100%     |
 
 Slide notes also plays a `Slide` sample when beginning the slide, and is skinnable by adding a `slide.(wav/mp3/ogg)` sound file in your skin. The sample can be toggled in the settings menu.
 
@@ -97,15 +93,17 @@ Protip: A player can finish most of the body ahead of time, and attend to other 
 
 ## TOUCH
 
-[[images/Notes/TOUCH.png]]
+[[images/Notes/touch.png]]
 
 These are similar to TAP notes, except they can appear anywhere on the playfield. They are pretty easy to hit, as early hits are still considered perfect.
 
 These notes also do not block input, so they can be hit with other notes at the same time.
 
+
 | Judgement | Score Value | Accuracy |
 | --------- | ----------- | -------- |
 | Miss      | 0           | 0%       |
-| Good      | 100         | 33.33%   |
-| Great     | 200         | 66.66%   |
-| Perfect   | 300         | 100%     |
+| Good      | 100 * 3     | 32.78%   |
+| Great     | 200 * 3     | 65.57%   |
+| Perfect   | 300 * 3     | 98.36%   |
+| Critical  | 305 * 3     | 100%     |

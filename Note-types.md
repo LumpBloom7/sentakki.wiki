@@ -1,3 +1,4 @@
+# Notes
 ## TAPs
 
 [[images/Notes/tap.png]]
@@ -46,25 +47,6 @@ These notes will always appear at the center of the playfield. They do not have 
 | Perfect   | 300         | 98.36%   |
 | Critical  | 305         | 100%     |
 
-## BREAK modifier
-
-[[images/Notes/break.png]]
-
-These modifier enhances the scoring of existing notes by multiplying their weighting by 5.
-
-Notes with the Break modifier will appear OrangeRed. And takes priority over other potential colours (twin colour or original colour)
-
-TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
-
-| Judgement | Score Value | Accuracy |
-| --------- | ----------- | -------- |
-| Miss      | 0           | 0%       |
-| Good      | 100 * 5     | 32.78%   |
-| Great     | 200 * 5     | 65.57%   |
-| Perfect   | 300 * 5     | 98.36%   |
-| Critical  | 305 * 5     | 100%     |
-
-
 ## SLIDEs
 
 [[images/Notes/slide.png]]
@@ -107,3 +89,42 @@ These notes also do not block input, so they can be hit with other notes at the 
 | Great     | 200 * 3     | 65.57%   |
 | Perfect   | 300 * 3     | 98.36%   |
 | Critical  | 305 * 3     | 100%     |
+
+
+# Modifiers
+
+
+## BREAK modifier
+
+[[images/Notes/break.png]]
+
+This modifier enhances the scoring of existing notes by multiplying their weighting by 5.
+
+Notes with the BREAK modifier will appear OrangeRed. And takes priority over other potential colours (twin colour or original colour)
+
+TLDR: BREAK notes are worth a lot, and that it is essential to get a perfect on these notes.
+
+| Judgement | Score Value | Accuracy |
+| --------- | ----------- | -------- |
+| Miss      | 0           | 0%       |
+| Good      | 100 * 5     | 32.78%   |
+| Great     | 200 * 5     | 65.57%   |
+| Perfect   | 300 * 5     | 98.36%   |
+| Critical  | 305 * 5     | 100%     |
+
+## BREAK modifier
+
+[[images/Notes/ex.png]]
+
+This modifier simplifies the judgement of a note to be "Hit or Miss". In other words, any hit within the hittable range is a Perfect, regardless of timing.
+
+This modifier can be combined with the BREAK modifier as well.
+
+Note: There is still a distinction between Critical and Perfect, in order to encourage that players still hit them as best as possible.
+
+| Judgement | Score Value | Accuracy |
+| --------- | ----------- | -------- |
+| Miss      | 0           | 0%       |
+| Perfect   | 300         | 98.36%   |
+| Critical  | 305         | 100%     |
+

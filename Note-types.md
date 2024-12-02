@@ -128,3 +128,4 @@ Note: There is still a distinction between Critical and Perfect, in order to enc
 | Perfect   | 300         | 98.36%   |
 | Critical  | 305         | 100%     |
 
+<!-- test comment -->

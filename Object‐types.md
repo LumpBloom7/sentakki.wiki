@@ -1,4 +1,4 @@
-# Objects types
+# Object types
 
 Sentakki has 5 hit object types and 2 modifiers which require the user to act in a specific way, providing a unique gameplay experience.
 
@@ -81,7 +81,7 @@ Since notes with a BREAK modifier reward the user with a bigger amount of score,
 ![](img\ex.png "A visual representation of a TAP with a EX modifier.")
 
 This modifier simplifies the judgement of a note to always be at least a "Perfect" judgement even if without the modifier that wouldn't be the case. 
-The EX modifier can be easily be distinguished thanks to its 
+The EX modifier can be easily be distinguished thanks to its glow-like look. 
 "Critical" judgments still can be achieved when a note has a EX modifier, so the user should try to still be accurate regardless of the modifier 
 
 This modifier can be combined with the BREAK modifier as well.

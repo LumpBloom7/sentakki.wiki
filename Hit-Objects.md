@@ -2,35 +2,40 @@ Sentakki has 5 hit object types and 2 modifiers which require the user to act in
 
 # Note types
 
-All of sentakki's note types work in a different way. They reward the user depending on timing and the object type itself.
+All of sentakki's note types work differently. They reward the user depending on timing and the object type itself.
 
 As of now, sentakki has 5 note types:
 
-- [TAPs](#taps)
-- [HOLDs](#holds)
-- [TOUCH HOLDs](#touch-holds)
-- [SLIDEs](#slides)
-- [TOUCH](#touch)
+- [Note types](#note-types)
+  - [TAPs](#taps)
+  - [HOLDs](#holds)
+  - [TOUCHHOLDs](#touchholds)
+  - [SLIDEs](#slides)
+  - [TOUCH](#touch)
+- [Modifiers](#modifiers)
+  - [BREAK modifier](#break-modifier)
+  - [EX modifier](#ex-modifier)
+- [Scoring](#scoring)
 
-For more information about the scoring of each objects, see [scoring](#scoring)
+For more information about the scoring of each object, see [scoring](#scoring).
 
 ## TAPs
 
 [[images/Notes/tap.png]]
 
-These notes will appear from the centre and move outwards. Tap them as they intersect the ring to get as much score and accuracy as possible.
+These notes will appear from the center and move outwards. Tap them as they intersect the ring to get as much score and accuracy as possible.
 
-TAPs can appear yellow when a another note has the same `StartTime`.
+TAPs can appear yellow when another note has the same starting time.
 
 ## HOLDs
 
 [[images/Notes/hold.png]]
 
-HOLDs require the user to first tap on the note, and later hold it until its tail will reach the ring. Holds are composed of two timed judgments, meaning that the tap and the release are independently judged.
+HOLDs require the user to first tap on the note, and later hold it until its tail will reach the ring. Holds are composed of two timed judgements, meaning that the tap and the release are independently judged.
 
 If the user releases a HOLD prematurely, they may "re-catch" the note without penalty if done within a short timespan, after which the judgement slowly goes down, capping at a "Good" judgement if the player does eventually re-catch the note.
 
-## TOUCH HOLDs
+## TOUCHHOLDs
 
 [[images/Notes/TOUCHHOLD.png]]
 
@@ -52,14 +57,14 @@ SLIDEs bodies can also contain the BREAK and EX modifiers.
 
 [[images/Notes/touch.png]]
 
-These are similar to TAP notes, except they can appear anywhere inside the ring. They can't appear on the ring itself, or near the ring. 
+These are similar to TAP notes, except they can appear anywhere inside the ring. They can't appear on the ring itself, or outside the ring.
 They are pretty easy to time correctly, as they have a more lenient time window than rest of the objects.
 
 These notes also do not block input, so they can be hit with other notes at the same time.
 
 # Modifiers
 
-Most of sentakki's hit objects can sometimes have modifiers, which change how they work and reward players.
+Sentakki's hit objects can sometimes have modifiers, which slightly alters how they are scored.
 As of now, there are two modifiers:
 
 - [BREAK](#break-modifier)
@@ -71,8 +76,8 @@ As of now, there are two modifiers:
 
 The BREAK modifier enhances the scoring of existing notes by multiplying their weighting by 5.
 
-Notes with the BREAK modifier will have an deep orange color, which takes priority over other potential colors notes may have.
-Since notes with a BREAK modifier reward the user with a bigger amount of score, its important to be as accurate with them as possible to achieve a higher score. 
+Notes with the BREAK modifier will have a deep orange color, which takes priority over other potential colors notes may have.
+Since notes with a BREAK modifier reward the user with a bigger amount of score, it's important to be as accurate with them as possible to achieve a higher score. 
 
 ## EX modifier
 
@@ -80,7 +85,7 @@ Since notes with a BREAK modifier reward the user with a bigger amount of score,
 
 This modifier simplifies the judgement of a note to always be at least a "Perfect" judgement even if without the modifier that wouldn't be the case. 
 The EX modifier can be easily be distinguished thanks to its glow-like look. 
-"Critical" judgments still can be achieved when a note has a EX modifier, so the user should try to still be accurate regardless of the modifier 
+"Critical" judgements still can be achieved when a note has the EX modifier, so the user should try to still be accurate regardless of the modifier 
 
 This modifier can be combined with the BREAK modifier as well.
 
@@ -88,12 +93,131 @@ This modifier can be combined with the BREAK modifier as well.
 
 Every object in sentakki rewards the user different scores and accuracy depending on timing and the object itself.
 
-For a overview of the score and accuracy all objects reward the user with, see the following table:
+For an overview of the score and accuracy all objects reward the user with, see the following table:
 
-| Judgement | TAPs, SLIDE(TAP), TOUCH objects | HOLDs | SLIDE (body) | all BREAK notes | Accuracy |
-| :-------: | :---------: | :---------: | :---------: | :---------: | :------: |
-| Miss      | 0           | 0           | 0           | 0           | 0%       |
-| Good      | 100         | 100 * 2     | 100 * 3     | 100 * 5     | 32.78%   |
-| Great     | 200         | 200 * 2     | 200 * 3     | 200 * 5     | 65.57%   |
-| Perfect   | 300         | 300 * 2     | 300 * 3     | 300 * 5     | 98.36%   |
-| Critical  | 305         | 305 * 2     | 305 * 3     | 305 * 5     | 100%     |
+<table>
+    <thead>
+        <tr>
+            <th>
+                Judgement
+            </th>
+            <th colspan="4">
+                Scoring
+            </th>
+            <th colspan="6">
+                Multipliers
+            </th>
+        </tr>
+    <tbody>
+        <tr>
+            <td>
+            </td>
+            <td align="center" colspan="2">
+                Normal
+            </td>
+            <td align="center" colspan="2">
+                EX
+            </td>
+            <td align="center">
+                TAP
+            </td>
+            <td align="center">
+                TOUCH
+            </td>
+            <td align="center">
+                TOUCHHOLD
+            </td>
+            <td align="center">
+                HOLD
+            </td>
+            <td align="center">
+                SLIDE
+            </td>
+            <td align="center">
+                BREAK
+            </td>
+        </tr>
+        <tr>
+            <td align="center">
+                Miss
+            </td>
+            <td align="center" colspan="4">
+                0
+            </td>
+            <td rowspan="5" colspan="3" align="center">
+                x 1
+            </td>
+            <td rowspan="5" align="center">
+                x2
+            </td>
+            <td rowspan="5" align="center">
+                x3
+            </td>
+            <td rowspan="5" align="center">
+                x5
+            </td>
+        </tr>
+        <tr>
+            <td align="center">
+                Good
+            </td>
+            <td align="center">
+                100
+            </td>
+            <td align="center">
+                32.78%
+            </td>
+            <td align="center">
+                300
+            </td>
+            <td align="center" rowspan="3">
+                98.36%
+            </td>
+        </tr>
+        <tr>
+            <td align="center">
+                Great
+            </td>
+            <td align="center">
+                200
+            </td>
+            <td align="center">
+                65.57%
+            </td>
+            <td align="center">
+                300
+            </td>
+        </tr>
+        <tr>
+            <td align="center">
+                Perfect
+            </td>
+            <td align="center">
+                300
+            </td>
+            <td align="center">
+                98.36%
+            </td>
+            <td align="center">
+                300
+            </td>
+        </tr>
+        <tr>
+            <td align="center">
+                Critical
+            </td>
+            <td align="center">
+                305
+            </td>
+            <td align="center">
+                100%
+            </td>
+            <td align="center">
+                305
+            </td>
+            <td align="center">
+                100%
+            </td>
+        </tr>
+    </tbody>
+</table>

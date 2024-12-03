@@ -1,8 +1,6 @@
-# Hit Objects
-
 Sentakki has 5 hit object types and 2 modifiers which require the user to act in a specific way, providing a unique gameplay experience.
 
-## Note types
+# Note types
 
 All of sentakki's note types work in a different way. They reward the user depending on timing and the object type itself.
 
@@ -16,7 +14,7 @@ As of now, sentakki has 5 note types:
 
 For more information about the scoring of each objects, see [scoring](#scoring)
 
-### TAPs
+## TAPs
 
 [[images/Notes/tap.png]]
 
@@ -24,7 +22,7 @@ These notes will appear from the centre and move outwards. Tap them as they inte
 
 TAPs can appear yellow when a another note has the same `StartTime`.
 
-### HOLDs
+## HOLDs
 
 [[images/Notes/hold.png]]
 
@@ -32,13 +30,13 @@ HOLDs require the user to first tap on the note, and later hold it until its tai
 
 If the user releases a HOLD prematurely, they may "re-catch" the note without penalty if done within a short timespan, after which the judgement slowly goes down, capping at a "Good" judgement if the player does eventually re-catch the note.
 
-### TOUCH HOLDs
+## TOUCH HOLDs
 
 [[images/Notes/TOUCHHOLD.png]]
 
 TOUCH HOLDs always appear at the center of the playfield, and require the user to hold them as long as possible. They do not have a strict timing window, the judgement is determined based on how long the player held it down.
 
-### SLIDEs
+## SLIDEs
 
 [[images/Notes/slide.png]]
 
@@ -50,7 +48,7 @@ The SLIDE part is a hit object that varies in distance and shape. The user must 
 
 SLIDEs bodies can also contain the BREAK and EX modifiers.
 
-### TOUCH
+## TOUCH
 
 [[images/Notes/touch.png]]
 
@@ -59,7 +57,7 @@ They are pretty easy to time correctly, as they have a more lenient time window 
 
 These notes also do not block input, so they can be hit with other notes at the same time.
 
-## Modifiers
+# Modifiers
 
 Most of sentakki's hit objects can sometimes have modifiers, which change how they work and reward players.
 As of now, there are two modifiers:
@@ -67,7 +65,7 @@ As of now, there are two modifiers:
 - [BREAK](#break-modifier)
 - [EX](#ex-modifier)
 
-### BREAK modifier 
+## BREAK modifier 
 
 [[images/Notes/break.png]]
 
@@ -76,7 +74,7 @@ The BREAK modifier enhances the scoring of existing notes by multiplying their w
 Notes with the BREAK modifier will have an deep orange color, which takes priority over other potential colors notes may have.
 Since notes with a BREAK modifier reward the user with a bigger amount of score, its important to be as accurate with them as possible to achieve a higher score. 
 
-### EX modifier
+## EX modifier
 
 [[images/Notes/ex.png]]
 
@@ -86,7 +84,7 @@ The EX modifier can be easily be distinguished thanks to its glow-like look.
 
 This modifier can be combined with the BREAK modifier as well.
 
-## Scoring
+# Scoring
 
 Every object in sentakki rewards the user different scores and accuracy depending on timing and the object itself.
 

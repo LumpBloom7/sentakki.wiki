@@ -167,7 +167,7 @@ For an overview of the score and accuracy all objects reward the user with, see 
             <td align="center">
                 32.78%
             </td>
-            <td align="center">
+            <td align="center" rowspan="3">
                 300
             </td>
             <td align="center" rowspan="3">
@@ -184,9 +184,6 @@ For an overview of the score and accuracy all objects reward the user with, see 
             <td align="center">
                 65.57%
             </td>
-            <td align="center">
-                300
-            </td>
         </tr>
         <tr>
             <td align="center">
@@ -197,9 +194,6 @@ For an overview of the score and accuracy all objects reward the user with, see 
             </td>
             <td align="center">
                 98.36%
-            </td>
-            <td align="center">
-                300
             </td>
         </tr>
         <tr>

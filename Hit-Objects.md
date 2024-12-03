@@ -1,4 +1,4 @@
-# Object types
+# Hit Objects
 
 Sentakki has 5 hit object types and 2 modifiers which require the user to act in a specific way, providing a unique gameplay experience.
 
@@ -18,7 +18,7 @@ For more information about the scoring of each objects, see [scoring](#scoring)
 
 ### TAPs
 
-![](img\tap.png "A visual representation of a TAP.")
+[[images/Notes/tap.png]]
 
 These notes will appear from the centre and move outwards. Tap them as they intersect the ring to get as much score and accuracy as possible.
 
@@ -26,7 +26,7 @@ TAPs can appear yellow when a another note has the same `StartTime`.
 
 ### HOLDs
 
-![](img\hold.png "A visual representation of a HOLD.")
+[[images/Notes/hold.png]]
 
 HOLDs require the user to first tap on the note, and later hold it until its tail will reach the ring. Holds are composed of two timed judgments, meaning that the tap and the release are independently judged.
 
@@ -34,13 +34,13 @@ If the user releases a HOLD prematurely, they may "re-catch" the note without pe
 
 ### TOUCH HOLDs
 
-![](img\touchhold.png "A visual representation of a TOUCH HOLD.")
+[[images/Notes/TOUCHHOLD.png]]
 
 TOUCH HOLDs always appear at the center of the playfield, and require the user to hold them as long as possible. They do not have a strict timing window, the judgement is determined based on how long the player held it down.
 
 ### SLIDEs
 
-![](img\slide.png "A visual representation of a SLIDE.")
+[[images/Notes/slide.png]]
 
 SLIDEs are composed of two separate hit objects. A TAP using a star, and a slide body which composed of numerous chevrons.
 
@@ -52,7 +52,7 @@ SLIDEs bodies can also contain the BREAK and EX modifiers.
 
 ### TOUCH
 
-![](img\touch.png "A visual representation of a TOUCH note.")
+[[images/Notes/touch.png]]
 
 These are similar to TAP notes, except they can appear anywhere inside the ring. They can't appear on the ring itself, or near the ring. 
 They are pretty easy to time correctly, as they have a more lenient time window than rest of the objects.
@@ -69,7 +69,7 @@ As of now, there are two modifiers:
 
 ### BREAK modifier 
 
-![](img\break.png "A visual representation of a TAP with a BREAK modifier.")
+[[images/Notes/break.png]]
 
 The BREAK modifier enhances the scoring of existing notes by multiplying their weighting by 5.
 
@@ -78,7 +78,7 @@ Since notes with a BREAK modifier reward the user with a bigger amount of score,
 
 ### EX modifier
 
-![](img\ex.png "A visual representation of a TAP with a EX modifier.")
+[[images/Notes/ex.png]]
 
 This modifier simplifies the judgement of a note to always be at least a "Perfect" judgement even if without the modifier that wouldn't be the case. 
 The EX modifier can be easily be distinguished thanks to its glow-like look. 

@@ -51,12 +51,3 @@ The small number is meant to be a rough approximation to the speed values of mai
 This adjusts the animation speed of [TOUCH notes](https://github.com/LumpBloom7/sentakki/wiki/Note-types#touch-experimental) and [TOUCH HOLD notes](https://github.com/LumpBloom7/sentakki/wiki/Note-types#touch-holds). The animation time only applies to the fade-in/scale-in of the notes, the rest of the animation is determined by other factors.
 
 The small number is meant to be a rough approximation to the speed values of maimai.
-
-## Lane input mode
-
-This relates to what kinds of inputs the receptor will accept.
-
-| Option | Description                                                                                                                                                                                                                                                                                             |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Button | The receptor will only send events to HitObjects if it is clicked by the player.                                                                                                                                                                                                                        |
-| Sensor | The receptor will send events when the player clicks on it, or when it detected a clicked pointer have entered its boundaries. Moving into a new lane while holding will act as if a click have happened on that receptor. This option is used when touchscreen is used, regardless of user preference. |

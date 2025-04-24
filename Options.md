@@ -1,6 +1,6 @@
 Sentakki has a few options to customize your experience while playing this gamemode, you may have even stumbled upon this section within the option menus
 
-[[images/Options.png]]
+![](https://github.com/user-attachments/assets/3b3389f8-5c1c-4ce5-86f3-4b531cf331ee "sentakki settings")
 
 This page will serve as a kind of reference to what each customization option does, and to allow you to find the perfect setup.
 

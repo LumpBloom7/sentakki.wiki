@@ -8,7 +8,7 @@ Installing rulesets is very straightforward and simple.
 
 From the osu! settings menu, there should be a button named "Open osu! folder". Alternatively, on Windows you could navigate to the data folder directly via Windows Explorer, by default this location is `%AppData%/osu!/rulesets`.
 
-[[/images/Instuction1.png]]
+![](https://github.com/user-attachments/assets/f8dcd4c5-075d-44b1-820d-6292ea2fbd29 "Open osu! folder in settings")
 
 ### Android
 

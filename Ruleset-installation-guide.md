@@ -2,6 +2,15 @@ The ruleset should work on every platform that osu!(lazer) supports, with few ex
 
 Installing rulesets is very straightforward and simple.
 
+## Pre-requisites
+
+* osu!(lazer) is installed
+  * PC: <https://osu.ppy.sh/home/download>
+  * Android: <https://github.com/ppy/osu/releases/latest/download/sh.ppy.osulazer.apk>
+  * iOS:
+    *  [Apple Testflight](https://osu.ppy.sh/home/testflight)
+    *  [Sideloadable ipa](https://github.com/ppy/osu/releases/download/2025.424.0/osu.iOS.ipa)  [[iOS ipa installation guid | iOS installation guide]]
+
 ## Step 1: Navigate to `osu` data directory
 
 ### Windows, macOS, and Linux
@@ -12,13 +21,10 @@ From the osu! settings menu, there should be a button named "Open osu! folder". 
 
 ### Android
 
-*Note: sentakki doesn't support the DLL installation method, you can instead get a prebuilt APK with sentakki in the `#android-builds` channel in the [hishikki Dev Server](https://discord.com/invite/CQPNADu).*
-
-In Android, there isn't the "Open osu! folder" button. You can access the `Android/data/sh.ppy.osulazer/files/rulesets` folder using a computer.
+In Android, there isn't the "Open osu! folder" button. You can access the `Android/data/sh.ppy.osulazer/files/rulesets` folder using a computer and copy the ruleset DLL to that directory.
 
 ### iOS
-
-See [[iOS installation guide]].
+In Android, there isn't the "Open osu! folder" button. The osu data directory can be accessed via iTunes on a computer.
 
 ## Step 2: Installing the ruleset
 

@@ -1,9 +1,5 @@
 [[images/logov4.png]]
 
-Welcome to the sentakki wiki!
-
-Thank you for showing interest in sentakki.
-
-Sentakki is a custom osu!lazer ruleset based on Sega's maimai. 
-
-Refer to the sidebar for instructions to install the ruleset and learn about the various note types.
+Sentakki is an implementation of maimaiDX gameplay for osu!.  
+While it matches the gameplay of maimaiDX, it is not aiming to be an exact copy of the arcade experience. [[Similarities and differences can be found here|Similarities and Differences]].  
+Those aiming for a more faithful experience may instead prefer [MajdataPlay](https://github.com/LingFeng-bbben/MajdataPlay/releases)(Windows) or [AstroDX](https://github.com/2394425147/astrodx)(Android/iOS), or the [real deal](https://maimai.sega.com/)(arcade only).

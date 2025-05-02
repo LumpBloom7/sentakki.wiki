@@ -34,3 +34,4 @@
 * Touch note cheesing has been toned down
   * Hitting half of all touch notes does not automatically hit the other half.
   * Just git gud bruv
+> Note: Further details on Hit Objects can be found [[Here|Hit Objects]]

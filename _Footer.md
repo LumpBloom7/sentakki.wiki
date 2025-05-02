@@ -1,1 +1,0 @@
-If this project interests you, and you want to see this project reach its goal, do consider supporting this project via the `Sponsor` button above so that I can spend more time working on this project.

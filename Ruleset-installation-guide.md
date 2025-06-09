@@ -24,7 +24,7 @@ From the osu! settings menu, there should be a button named "Open osu! folder". 
 In Android, there isn't the "Open osu! folder" button. You can access the `Android/data/sh.ppy.osulazer/files/rulesets` folder using a computer and copy the ruleset DLL to that directory.
 
 ### iOS
-In Android, there isn't the "Open osu! folder" button. The osu data directory can be accessed via iTunes on a computer.
+In iOS, there isn't the "Open osu! folder" button. The osu data directory can be accessed via iTunes on a computer.
 
 ## Step 2: Installing the ruleset
 

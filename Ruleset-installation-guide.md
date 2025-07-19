@@ -9,7 +9,7 @@ Installing rulesets is very straightforward and simple.
   * Android: <https://github.com/ppy/osu/releases/latest/download/sh.ppy.osulazer.apk>
   * iOS:
     *  [Apple Testflight](https://osu.ppy.sh/home/testflight)
-    *  [Sideloadable ipa](https://github.com/ppy/osu/releases/download/2025.424.0/osu.iOS.ipa)  [[iOS ipa installation guid | iOS installation guide]]
+    *  [Sideloadable ipa](https://github.com/ppy/osu/releases/download/2025.424.0/osu.iOS.ipa) - [[iOS ipa installation guidE | iOS installation guide]]
 
 ## Step 1: Navigate to `osu` data directory
 

@@ -39,7 +39,7 @@ If the user releases a HOLD prematurely, they may "re-catch" the note without pe
 
 [[images/Notes/TOUCHHOLD.png]]
 
-TOUCH HOLDs always appear at the center of the playfield, and require the user to hold them as long as possible. They do not have a strict timing window, the judgement is determined based on how long the player held it down.
+TOUCH HOLDs just like the HOLDs, but it can appear anywhere on the playfield, inside the ring; and require the user to hold them as long as possible. They do not have a strict timing window, the judgement is determined based on how long the player held it down.
 
 ## SLIDEs
 

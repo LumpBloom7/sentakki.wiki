@@ -1,4 +1,3 @@
-# Hitsounding
 Currently, sentakki using some of the hitsound from the skin to assign to note type
 
 | Note type                    | Assigned Sound | Notes |

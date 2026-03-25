@@ -1,6 +1,6 @@
 
 
-Currently, sentakki using some of the hitsound from the skin to assign to note type
+As of release build 2026.305.2, sentakki using some of the hitsound from the skin to assign to note type
 
 | Note type                    | Assigned Sound | Notes |
 |:------------------------------:|:----------------:|:--------------:|

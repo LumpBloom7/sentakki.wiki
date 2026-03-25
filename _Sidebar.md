@@ -4,4 +4,4 @@
   * [[iOS ipa file sideload guide | iOS installation guide]]
 * [[Hit Objects]]
 * [[Options]]
-* [[Hitsounding via skinning]]
+* [[Hitsounding]]

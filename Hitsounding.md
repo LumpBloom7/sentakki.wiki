@@ -11,4 +11,4 @@ Currently, sentakki using some of the hitsound from the skin to assign to note t
 
 Note: If an object is modified, it will play the sound on top of each other. For example, a break tap will play both the `soft-hitnormal` and `spinnerbonus` sound at the same time
 
--# ⚠️This hitsound system mentioned here are not locked in and prone to changes in the future. If you want to modify, please check here upon for any changes that might occur.⚠️
+### ⚠️This hitsound system mentioned here are not locked in and prone to changes in the future. If you want to modify, please check here upon for any changes that might occur.⚠️

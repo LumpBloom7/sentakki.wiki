@@ -1,7 +1,7 @@
 ## sentakki Beatmap Editor
 The sentakki Editor is an UI-based maimai chart creation tool designed for use in sentakki. 
 > [!WARNING]  
-> Sentakki cannot save your content. Everything you design will be deleted as soon as you close the editor. Related: https://github.com/ppy/osu/issues/11736, https://github.com/LumpBloom7/sentakki/issues/791
+> Sentakki cannot save your content. Everything you design will be deleted as soon as you close the editor. Related: [osu/#11736](https://github.com/ppy/osu/issues/11736), [#791](https://github.com/LumpBloom7/sentakki/issues/791)
 <img alt="sentakki Editor image" src="https://github.com/user-attachments/assets/92ffdc86-434d-4528-b9b2-092c5a263c02" />
 
 
@@ -30,7 +30,7 @@ Sentakki features, along the regular [hitsounding options](https://osu.ppy.sh/wi
 All objects can have both the `Break` and `Ex` modifier applied to them, except for `TouchHold`s which can only can have the `Break` modifier.
 
 ## Inspector
-The inspection tool allows the user to view precise information about the selected note, such as its position, time or modifiers.
+The inspection tool allows the user to view precise information about the selected note such as position, time or modifiers.
 Most of the options from the `Inspector` tool can be directly altered by left clicking on the text.
 
 ## Slide Creation

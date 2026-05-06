@@ -52,7 +52,8 @@ Both methods feature the following options:
 
 ## Advanced Information
 > [!NOTE]
-> Changing some of these options could result in your map receiving an unofficial "Aspire" or "Utage" label.
+> Changing some of these options could affect impact the playability of your beatmap. Be sure to playtest your beatmap to ensure that it remains fun.
+
 - Touch Snap Grid (Accessible from the toolbox, or using the keybind <kbd>Y</kbd>): Snaps all touches to [valid simai sensors](https://w.atwiki.jp/simai/pages/1003.html#id_2e7f7388). Typically used for backwards compatibility.
 - Slide Modifiers (accessibly by right clicking the slide body): Adds the Break or Ex modifiers directly to the Slide Body.
 - Slide shoot offset (accessible by left clicking on the slide, navigating to its start and dragging the white dot, or with <kbd>+</kbd> and <kbd>-</kbd>): Changes the delay between the Slide Star landing on the ring and starting its movement.

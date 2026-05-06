@@ -6,6 +6,7 @@ The sentakki Editor is an UI-based maimai chart creation tool designed for use i
 ## Interface
 <img alt="sentakki Editor image" src="https://github.com/user-attachments/assets/92ffdc86-434d-4528-b9b2-092c5a263c02" />
 The interface of the editor follows the standard osu!lazer interface. 
+
  - The toolbox and toggles are located on the left side of the screen.
  - The inspection tab is located on the right side.
 

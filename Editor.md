@@ -52,7 +52,7 @@ Both methods feature the following options:
 
 ## Advanced Information
 > [!NOTE]
-> Changing some of these options could affect impact the playability of your beatmap. Be sure to playtest your beatmap to ensure that it remains fun.
+> Changing some of these options could affect impact the playability of your beatmap. Make sure that your beatmap remains fun when using these tools.
 
 - Touch Snap Grid (Accessible from the toolbox, or using the keybind <kbd>Y</kbd>): Snaps all touches to [valid simai sensors](https://w.atwiki.jp/simai/pages/1003.html#id_2e7f7388). Typically used for backwards compatibility.
 - Slide Modifiers (accessibly by right clicking the slide body): Adds the Break or Ex modifiers directly to the Slide Body.

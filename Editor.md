@@ -57,4 +57,4 @@ Both methods feature the following options:
 - Slide Modifiers (accessibly by right clicking the slide body): Adds the Break or Ex modifiers directly to the Slide Body.
 - Slide shoot offset (accessible by left clicking on the slide, navigating to its start and dragging the white dot, or with <kbd>+</kbd> and <kbd>-</kbd>): Changes the delay between the Slide Star landing on the ring and starting its movement.
 - Omit Slide Tap (accessibly by right clicking the slide): Removes the star from the Slide.
-- Hold note length manipulation: You can select a `Hold` note and drag the dots located within it to change its length. This also allows you to create zero length hold notes. `TouchHold`s do not support this functionality.
+- Hold note length manipulation: You can select a `Hold` note and drag the dots located within it to change its length. This also allows you to create zero length hold notes.

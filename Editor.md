@@ -46,9 +46,9 @@ There are two methods which you can use to change an already placed slide:
 - Inspector: Select the Slide using left click and select a slide shape from the inspector menu (under `Segments:`).
 
 Both methods feature the following options:
-- Duplicate: Adds a clone of the previous shape to the end of the currrecntly selected shape.
-- End Lane: Changes the end of the currently selected shape. The numbers match the [playfield lane number](https://w.atwiki.jp/simai/pages/1003.html#id_41f8fdb8).
-- Delete/Delete Segment: Deletes the currently selected segment.
+- Duplicate: Adds a clone of the previous shape to the end of the currently selected shape.
+- End Lane: Changes the ending lane of the currently selected shape.
+- Delete Segment: Deletes the currently selected segment.
 
 ## Advanced Information
 > [!NOTE]

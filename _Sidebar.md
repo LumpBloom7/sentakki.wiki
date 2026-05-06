@@ -4,4 +4,6 @@
   * [[iOS ipa file sideload guide | iOS installation guide]]
 * [[Hit Objects]]
 * [[Options]]
+* [[Editor]]
 * [[Hitsounding]]
+* [[Mascots]]

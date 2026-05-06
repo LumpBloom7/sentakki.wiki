@@ -56,6 +56,6 @@ Both methods feature the following options:
 
 - Touch Snap Grid (Accessible from the toolbox, or using the keybind <kbd>Y</kbd>): Snaps all touches to [valid simai sensors](https://w.atwiki.jp/simai/pages/1003.html#id_2e7f7388). Typically used for backwards compatibility.
 - Slide Modifiers (accessibly by right clicking the slide body): Adds the Break or Ex modifiers directly to the Slide Body.
-- Slide shoot offset (accessible by left clicking on the slide, navigating to its start and dragging the white dot, or with <kbd>+</kbd> and <kbd>-</kbd>): Changes the delay between the Slide Star landing on the ring and starting its movement.
-- Omit Slide Tap (accessibly by right clicking the slide): Removes the star from the Slide.
+- Slide shoot offset (accessible by left clicking on the slide, navigating to its start and dragging the white dot, or with <kbd>+</kbd> and <kbd>-</kbd>): Changes the delay between the initial tap and the start of the movement of the star along the body.
+- Omit Slide Tap (accessibly by right clicking the slide): Removes the initial tap from the Slide.
 - Hold note length manipulation: You can select a `Hold` note and drag the dots located within it to change its length. This also allows you to create zero length hold notes.

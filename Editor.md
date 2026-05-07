@@ -4,7 +4,7 @@ The sentakki Editor is an UI-based maimai chart creation tool designed for use i
 > Sentakki cannot save your content. Everything you design will be deleted as soon as you close the editor. Related: [osu/#11736](https://github.com/ppy/osu/issues/11736), [#791](https://github.com/LumpBloom7/sentakki/issues/791)
 
 ## Interface
-<img alt="sentakki Editor image" src="https://github.com/user-attachments/assets/92ffdc86-434d-4528-b9b2-092c5a263c02" />
+
 The interface of the editor follows the standard osu!lazer interface. 
 
  - The toolbox and toggles are located on the left side of the screen.

@@ -1,12 +1,8 @@
 Sentakki has a few options to customize your experience while playing this gamemode, you may have even stumbled upon this section within the option menus
 
-![](https://github.com/user-attachments/assets/3b3389f8-5c1c-4ce5-86f3-4b531cf331ee "sentakki settings")
-
 This page will serve as a kind of reference to what each customization option does, and to allow you to find the perfect setup.
 
-## Show Kiai Effects
-
-This option allows users to disable some of the effects that appears during kiai time. This includes the visualizer which will be active throughout kiai time, and the ring beat animation which happens everytime a note is hit during kiai time.
+<img width="519" height="441" alt="image" src="https://github.com/user-attachments/assets/ab4c48e4-f15b-432b-9704-331565a4a84c" />
 
 ## Show note start indicators
 

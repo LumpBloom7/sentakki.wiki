@@ -20,6 +20,7 @@ In the osu! settings menu, search for a button titled "Open osu! folder" and cli
 ### Android
 
 On Android, there isn't the "Open osu! folder" button. You need to connect your main device to a secondary device (PC/phone/tablet) using a physical cable, enable file transfer in the phone settings and, on your PC's file explorer, find the plugged in device and navigate to `/Android/data/sh.ppy.osulazer/files/rulesets/`
+Due to an Android bug, you might need to reboot your device before enabling file transfer.
 
 ### iOS
 In iOS, there isn't the "Open osu! folder" button. The osu data directory can be accessed via iTunes on a computer.

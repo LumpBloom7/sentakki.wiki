@@ -36,7 +36,7 @@ All rulesets should be in this folder.
 
 ### iOS
 
-Create a `rulesets` directory on your PC temporarily, and put ruleset files in, then drag the whole `rulesets` directory into "osu! Documents". This will completely replace (not merge) the `rulesets` directory in your device.
+Create a `rulesets` directory on your computer temporarily, and put ruleset files in, then drag the whole `rulesets` directory into "osu! Documents". This will completely replace (not merge) the `rulesets` directory in your device.
 
 To uninstall rulesets, put only the ruleset files you want to remain in the directory and drag it over.
 

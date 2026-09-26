@@ -24,11 +24,19 @@ On Android, there isn't the "Open osu! folder" button. You need to connect your 
 ### iOS
 In iOS, there isn't the "Open osu! folder" button. The osu data directory can be accessed via iTunes on a computer.
 
+![](https://github.com/user-attachments/assets/bfba0168-534d-44dc-ba38-d3796f79a00a "iTunes showing osu! data directory")
+
 ## Step 2: Installing the ruleset
 
 Copy the ruleset file into the `rulesets` directory. Make sure to delete the previous versions.
 
 All rulesets should be in this folder.
+
+### iOS
+
+Create a `rulesets` directory on your PC temporarily, and put ruleset files in, then drag the whole `rulesets` directory into "osu! Documents". This will completely replace (not merge) the `rulesets` directory in your device.
+
+To uninstall rulesets, put only the ruleset files you want to remain in the directory and drag it over.
 
 ## [OPTIONAL] Step 3: Installing different ruleset languages
 

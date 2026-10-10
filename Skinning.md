@@ -1,12 +1,15 @@
 > [!WARNING]
 Sentakki skinning is currently **under heavy development**. Not everything is currently skinnable.
 
+You can download a sample skin from [here](https://files.catbox.moe/grhjo5.osk)
+
 > [!NOTE]
 > - {/n} refers to animations. If you do not intend to animate, you can safely ignore this. 
 > - {@2x} refers to the HD version of the note. Please read the [osu! wiki](https://osu.ppy.sh/wiki/en/Skinning/FAQ#hd-images) for more information
 
 > [!IMPORTANT]
-> - All notes (besides the TouchHold) **require to be transparent** in order to function properly. You can use [PineTools](https://pinetools.com/change-image-saturation) to change the saturation of your notes (drag the saturation slider all the way down to `-100`)
+> - Sentakki uses the following colours for notes: #FF0064 (for taps and holds), #7CF6FF (for touches and slides)
+> - All notes (besides the TouchHold) **require to be in greyscale** in order to function properly. You can use [PineTools](https://pinetools.com/change-image-saturation) to change the saturation of your notes one you finish skinning (drag the saturation slider all the way down to `-100`)
 
 ## Ring
  - For a 600x600 ring, notes will intersect the ring at a radius of 293
@@ -48,20 +51,19 @@ Additionally, sentakki features skinnable early and late indicators:
 > [!WARNING]
 Hold skinning is not currently merged. [#910](https://github.com/LumpBloom7/sentakki/pull/910)
 
- - Body
-
-   - Used to fill in the middle part of the hold note, when extended or non-zero duration.
-   - The width is identical to a tap note, being 75 units.
-   - The height doesn't matter, what is in the texture will stretch to fill the entire height.
-
  - Head / Tail
 
    - Used to construct the head and tail of the hold.
-   - It is always visible.
-   - The texture follows the same metric as a tap note, and is centered where the dot usually appears.
-   - Half of the texture overlaps the middle part, and can be used to include details at the end beyond the direct head/tail area, such as the hold dot.
+   - They are two different files
+   - Half of the texture overlaps the middle part, and can be used to include details at the end beyond the direct head/tail area, such as a hold dot.
+   - Located at `sentakki/hitobjects/hold/head` and `sentakki/hitobjects/hold/tail`
 
-Just like the tap, the hold supports the glow and overlay layers.
+ - Body
+
+   - Used to fill in the middle part of the hold note, when extended or non-zero duration.
+   - Located at `sentakki/hitobjects/hold/body`
+
+Just like the tap, the hold layers support glow and overlay layers.
 
 ### Slide star
 WIP

@@ -9,7 +9,7 @@ You can download a sample skin from [here](https://files.catbox.moe/grhjo5.osk)
 
 > [!IMPORTANT]
 > - Sentakki uses the following colours for notes: #FF0064 (for taps and holds), #7CF6FF (for touches and slides)
-> - All notes **require to be in greyscale** in order to function properly. You can use [PineTools](https://pinetools.com/change-image-saturation) to change the saturation of your notes one you finish skinning (drag the saturation slider all the way down to `-100`)
+> - All notes **require to be in greyscale** in order to function properly. You can use [PineTools](https://pinetools.com/change-image-saturation) to change the saturation of your notes once you finish skinning (drag the saturation slider all the way down to `-100`)
 
 ## Ring
  - For a 600x600 ring, notes will intersect the ring at a radius of 293

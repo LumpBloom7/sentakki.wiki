@@ -5,5 +5,5 @@
 * [[Hit Objects]]
 * [[Editor]]
 * [[Options]]
-* [[Hitsounding]]
+* [[Skinning]]
 * [[Mascots]]

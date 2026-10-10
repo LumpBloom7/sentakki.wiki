@@ -19,9 +19,9 @@ In the osu! settings menu, search for a button titled "Open osu! folder" and cli
 
 ### Android
 
-On Android, there isn't the "Open osu! folder" button. You need to connect your main device to a secondary device (a computer or a phone) using a physical cable, enable file transfer in the settings of the device you want to install sentakki on and, on your secondary device's file explorer, find the plugged in device and navigate to `/Android/data/sh.ppy.osulazer/files/rulesets/`
+On Android, there isn't the "Open osu! folder" button. You need to connect your main device to a secondary device (computer or phone) using a physical cable, enable file transfer in settings and, on your secondary device's file explorer, find the plugged in device and navigate to `/Android/data/sh.ppy.osulazer/files/rulesets/`
 
-Due to an Android bug, you might need to reboot your device before enabling file transfer.
+Due to an Android bug, you might need to reboot your device before being able to enable file transfers.
 
 ### iOS
 In iOS, there isn't the "Open osu! folder" button. The osu data directory can be accessed via iTunes on a computer.

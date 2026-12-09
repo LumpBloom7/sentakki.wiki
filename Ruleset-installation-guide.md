@@ -8,6 +8,7 @@ Most rulesets should work on every platform that osu!(lazer) supports.
   * iOS:
     *  [Apple Testflight](https://osu.ppy.sh/home/testflight)
     *  [Sideloadable ipa](https://github.com/ppy/osu/releases/latest/download/osu.iOS.ipa) - [[iOS ipa installation guide | iOS installation guide]]
+ * You must be running the game on the `lazer` distribution channel. Do not use tachyon!
 
 ## Step 1: Navigate to `osu` data directory
 

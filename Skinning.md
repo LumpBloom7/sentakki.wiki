@@ -33,7 +33,7 @@ Additionally, sentakki features skinnable early and late indicators:
    - The mandatory base layer to the object.
    - Will be coloured based on the standard colouring rules of hitobjects.
    - Blendmode: Multiply
-   - Located at `sentakki/tap/base`
+   - Located at `sentakki/hitobjects/tap/base`
 
  - Glow
    - Will be coloured black if the hitobject is not EX, and inherits the note colour if it is EX.
